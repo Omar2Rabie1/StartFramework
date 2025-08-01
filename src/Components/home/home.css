@@ -1,0 +1,123 @@
+.my-home {
+  background-color: #1abc9c;
+  height: 100vh;
+}
+.my-home img {
+  margin-top: 5rem;
+  width: 20% !important;
+  margin-bottom: 2rem;
+}
+.home-text h2 {
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.my-star {
+  position: relative;
+}
+.my-star::after {
+  content: "";
+  width: 120px;
+  height: 5px;
+  background-color: aliceblue;
+  top: 8px;
+  left: 480px;
+  position: absolute;
+}
+.my-star::before {
+  content: "";
+  width: 120px;
+  height: 5px;
+  background-color: aliceblue;
+  top: 8px;
+  right: 480px;
+  position: absolute;
+}
+/* Responsive Design */
+/* X-Small devices (portrait phones, less than 576px) */
+@media (max-width: 575.98px) {
+  .my-home {
+    padding: 60px 15px;
+    margin-top: -30px !important;
+  }
+
+  .home-text h2 {
+    font-size: 2rem;
+  }
+
+  .my-star i {
+    font-size: 1.8rem;
+  }
+
+  .my-star::before,
+  .my-star::after {
+    width: 50px;
+  }
+
+  .my-home h5 {
+    font-size: 1.1rem;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  nav a {
+    font-size: 1rem;
+    padding: 6px 12px;
+  }
+}
+
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+  .home-text h2 {
+    font-size: 2.5rem;
+  }
+
+  .my-star::before,
+  .my-star::after {
+    width: 70px;
+  }
+
+  .my-home h5 {
+    font-size: 1.2rem;
+  }
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .home-text h2 {
+    font-size: 3rem;
+  }
+
+  .my-star::before,
+  .my-star::after {
+    width: 80px;
+  }
+}
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .home-text h2 {
+    font-size: 3.2rem;
+  }
+}
+
+/* X-Large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+  .home-text h2 {
+    font-size: 3.4rem;
+  }
+}
+
+/* XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1400px) {
+  .home-text h2 {
+    font-size: 4rem;
+  }
+
+  .my-home h5 {
+    font-size: 1.7rem;
+  }
+}

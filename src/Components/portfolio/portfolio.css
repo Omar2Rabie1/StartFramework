@@ -1,0 +1,129 @@
+.container-fluid{
+   background-color: #FFFFFF !important;
+}
+
+.head h2{
+   font-size: 40px;
+   font-weight: 700;
+   margin-top: 150px;
+}
+.my-photo{
+  
+   margin-left: 20px;
+}
+.image img{
+   width: 90%;
+}
+.image {
+  cursor: pointer;
+  position: relative;
+  margin-bottom: 20px;
+  
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 85.2%;
+  height: 100%;
+  background-color: rgba(26, 188, 156, 0.7); 
+  opacity: 0;
+  transition: 0.3s ease;
+  margin-left: 13px;
+
+
+}
+
+.image:hover .overlay {
+  opacity: 1;
+
+}
+
+.plus {
+  font-size: 60px;
+  color: white;
+  transition: transform 0.3s ease;
+  transform: scale(0.8);
+}
+
+.my-star{
+   position: relative;
+   color: #000;
+}
+.my-star::after{
+   content: "";
+     width: 177px;
+    height: 5px;
+    background-color: #000;
+    top: 8px;
+    left: 429px;
+    position: absolute;
+}
+.my-star::before{
+    content: "";
+     width: 177px;
+    height: 5px;
+    background-color: #000;
+    top: 8px;
+    right: 429px;
+    position: absolute;
+}
+/* ?modddddeeeeeeeeeeeel */
+.custom-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #2d6fca8f;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  max-width: 90%;
+  max-height: 90%;
+}
+
+.modal-img {
+  width: 50%;
+  height: auto;
+  border-radius: 8px;
+  margin: auto;
+}
+
+.d-none {
+  display: none;
+}
+
+.overlay {
+  cursor: pointer; /* عشان المستخدم يعرف إن الـ overlay قابل للنقر */
+}
+
+   @media (max-width: 575.98px){
+      .image{
+         margin-left: 25px;
+      }
+      .my-star::after{
+   content: "";
+     width: 177px;
+    height: 5px;
+    background-color: #000;
+    top: 8px;
+    left: 260px;
+    position: absolute;
+}
+.my-star::before{
+    content: "";
+     width: 177px;
+    height: 5px;
+    background-color: #000;
+    top: 8px;
+    right: 260px;
+    position: absolute;
+}
+   }
+   

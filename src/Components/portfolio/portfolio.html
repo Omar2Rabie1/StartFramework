@@ -1,0 +1,33 @@
+<div class="container-fluid">
+  <div class="head my-4">
+    <h2 class="text-center text-uppercase">portfolio component</h2>
+    <div class="my-star text-center">
+      <i class="fa-solid fa-star"></i>
+    </div>
+  </div>
+  <div class="row g-4">
+    @for (imag of images; track $index) {
+    <div class="col-lg-4 col-md-6 image">
+      <img [src]="imag" class="rounded-4" />
+      <div
+        class="overlay d-flex justify-content-center align-items-center rounded-4"
+        (click)="openModel(imag)"
+      >
+        <span class="plus"><i class="fa-solid fa-plus"></i></span>
+      </div>
+    </div>
+    }
+  </div>
+</div>
+
+<!-- Modal -->
+<div
+  id="customModal"
+  class="custom-modal"
+  [class.d-none]="!modalOpen"
+  (click)="closeModel($event)"
+>
+  <div class="modal-content">
+    <img [src]="selectImg" class="modal-img" />
+  </div>
+</div>
